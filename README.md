@@ -70,6 +70,14 @@ cargo build --release
 
 工具调试模式下进程状态表示工具是否运行成功，命令本身的退出码在 `exit=` 字段中。
 
+## 本机对照测试
+
+[测试结果与限制](bench/RESULTS.md) · [原始计量记录](bench/evidence.jsonl) · [验收题库](bench/cases.py)
+
+6 道单文件 Python 题，每题三次。双方都通过 18/18。使用的是统一沙箱适配的 Pi 1.12.0 SDK，不是默认 Pi CLI。
+
+在 Windows 下运行 `python -B bench/cases.py` 可用构建出的程序离线校准题库。`bench/verify.py` 还会严格核对当时可执行文件的 SHA-256；仓库没有收录二进制文件，其他机器重新构建后哈希可能不同。
+
 ## 许可证
 
 [MIT](LICENSE)
