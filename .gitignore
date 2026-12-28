@@ -1,0 +1,10 @@
+/target/
+/smoke/
+/bench/probe/
+__pycache__/
+*.dpapi
+.env
+.env.*
+*.pem
+*.key
+/sessions/
